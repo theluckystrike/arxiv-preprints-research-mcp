@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/arxiv-preprints-research-mcp",
   "title": "arXiv Preprints Research MCP",
   "description": "Search arXiv preprints, look up papers by ID, filter by author or category, and fetch recent papers.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/arxiv-preprints-research-mcp",
     "source": "github"
