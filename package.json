@@ -1,0 +1,55 @@
+{
+  "name": "arxiv-preprints-research-mcp",
+  "version": "1.0.0",
+  "description": "Search arXiv scientific preprints, fetch paper metadata by ID, browse by author or category, and track recent submissions over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/arxiv-preprints-research-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/arxiv-preprints-research-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/",
+  "bin": {
+    "arxiv-preprints-research-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "arxiv",
+    "preprints",
+    "research",
+    "papers",
+    "science",
+    "academic",
+    "literature",
+    "cloudflare-workers"
+  ]
+}
